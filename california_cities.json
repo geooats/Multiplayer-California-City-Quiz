@@ -1,0 +1,2900 @@
+[
+  {
+    "name": "Adelanto",
+    "lat": 34.580902,
+    "lon": -117.439458,
+    "population": 37941
+  },
+  {
+    "name": "Agoura Hills",
+    "lat": 34.148942,
+    "lon": -118.76393,
+    "population": 19429
+  },
+  {
+    "name": "Alameda",
+    "lat": 37.741911,
+    "lon": -122.259914,
+    "population": 78795
+  },
+  {
+    "name": "Albany",
+    "lat": 37.89065,
+    "lon": -122.318116,
+    "population": 19439
+  },
+  {
+    "name": "Alhambra",
+    "lat": 34.083571,
+    "lon": -118.136444,
+    "population": 80279
+  },
+  {
+    "name": "Aliso Viejo",
+    "lat": 33.57921,
+    "lon": -117.728898,
+    "population": 50457
+  },
+  {
+    "name": "Alturas",
+    "lat": 41.489136,
+    "lon": -120.551286,
+    "population": 2652
+  },
+  {
+    "name": "Amador City",
+    "lat": 38.418994,
+    "lon": -120.823263,
+    "population": 205
+  },
+  {
+    "name": "American Canyon",
+    "lat": 38.179033,
+    "lon": -122.259602,
+    "population": 21742
+  },
+  {
+    "name": "Anaheim",
+    "lat": 33.855502,
+    "lon": -117.758657,
+    "population": 344561
+  },
+  {
+    "name": "Anderson",
+    "lat": 40.449755,
+    "lon": -122.29507,
+    "population": 11171
+  },
+  {
+    "name": "Angels",
+    "lat": 38.071037,
+    "lon": -120.551729,
+    "population": 3728
+  },
+  {
+    "name": "Antioch",
+    "lat": 37.978336,
+    "lon": -121.796064,
+    "population": 118453
+  },
+  {
+    "name": "Apple Valley",
+    "lat": 34.533376,
+    "lon": -117.210358,
+    "population": 75029
+  },
+  {
+    "name": "Arcadia",
+    "lat": 34.132689,
+    "lon": -118.036347,
+    "population": 54472
+  },
+  {
+    "name": "Arcata",
+    "lat": 40.862291,
+    "lon": -124.074967,
+    "population": 18748
+  },
+  {
+    "name": "Arroyo Grande",
+    "lat": 35.124149,
+    "lon": -120.584533,
+    "population": 18249
+  },
+  {
+    "name": "Artesia",
+    "lat": 33.867591,
+    "lon": -118.080634,
+    "population": 15662
+  },
+  {
+    "name": "Arvin",
+    "lat": 35.194361,
+    "lon": -118.830569,
+    "population": 19661
+  },
+  {
+    "name": "Atascadero",
+    "lat": 35.485718,
+    "lon": -120.687942,
+    "population": 29743
+  },
+  {
+    "name": "Atherton",
+    "lat": 37.457072,
+    "lon": -122.201058,
+    "population": 7022
+  },
+  {
+    "name": "Atwater",
+    "lat": 37.354049,
+    "lon": -120.597177,
+    "population": 32248
+  },
+  {
+    "name": "Auburn",
+    "lat": 38.895075,
+    "lon": -121.076739,
+    "population": 13780
+  },
+  {
+    "name": "Avalon",
+    "lat": 33.343335,
+    "lon": -118.317615,
+    "population": 3267
+  },
+  {
+    "name": "Avenal",
+    "lat": 36.031107,
+    "lon": -120.116174,
+    "population": 14108
+  },
+  {
+    "name": "Azusa",
+    "lat": 34.138524,
+    "lon": -117.912253,
+    "population": 48383
+  },
+  {
+    "name": "Bakersfield",
+    "lat": 35.353171,
+    "lon": -119.037919,
+    "population": 417468
+  },
+  {
+    "name": "Baldwin Park",
+    "lat": 34.082824,
+    "lon": -117.971286,
+    "population": 69247
+  },
+  {
+    "name": "Banning",
+    "lat": 33.945903,
+    "lon": -116.899044,
+    "population": 31929
+  },
+  {
+    "name": "Barstow",
+    "lat": 34.866987,
+    "lon": -117.043035,
+    "population": 24897
+  },
+  {
+    "name": "Beaumont",
+    "lat": 33.876722,
+    "lon": -116.953009,
+    "population": 59502
+  },
+  {
+    "name": "Bell",
+    "lat": 33.979704,
+    "lon": -118.179249,
+    "population": 31930
+  },
+  {
+    "name": "Bellflower",
+    "lat": 33.887821,
+    "lon": -118.12725,
+    "population": 75716
+  },
+  {
+    "name": "Bell Gardens",
+    "lat": 33.964379,
+    "lon": -118.154437,
+    "population": 37565
+  },
+  {
+    "name": "Belmont",
+    "lat": 37.514398,
+    "lon": -122.294475,
+    "population": 27132
+  },
+  {
+    "name": "Belvedere",
+    "lat": 37.873567,
+    "lon": -122.470995,
+    "population": 2080
+  },
+  {
+    "name": "Benicia",
+    "lat": 38.072733,
+    "lon": -122.155169,
+    "population": 26477
+  },
+  {
+    "name": "Berkeley",
+    "lat": 37.865673,
+    "lon": -122.298725,
+    "population": 121749
+  },
+  {
+    "name": "Beverly Hills",
+    "lat": 34.07923,
+    "lon": -118.402437,
+    "population": 31027
+  },
+  {
+    "name": "Big Bear Lake",
+    "lat": 34.242888,
+    "lon": -116.893893,
+    "population": 5044
+  },
+  {
+    "name": "Biggs",
+    "lat": 39.411509,
+    "lon": -121.711375,
+    "population": 1941
+  },
+  {
+    "name": "Bishop",
+    "lat": 37.366381,
+    "lon": -118.395808,
+    "population": 3746
+  },
+  {
+    "name": "Blue Lake",
+    "lat": 40.880993,
+    "lon": -123.994912,
+    "population": 1159
+  },
+  {
+    "name": "Blythe",
+    "lat": 33.65352,
+    "lon": -114.621823,
+    "population": 17320
+  },
+  {
+    "name": "Bradbury",
+    "lat": 34.153159,
+    "lon": -117.968818,
+    "population": 883
+  },
+  {
+    "name": "Brawley",
+    "lat": 32.978454,
+    "lon": -115.528569,
+    "population": 28188
+  },
+  {
+    "name": "Brea",
+    "lat": 33.925178,
+    "lon": -117.865111,
+    "population": 47844
+  },
+  {
+    "name": "Brentwood",
+    "lat": 37.935578,
+    "lon": -121.71897,
+    "population": 66286
+  },
+  {
+    "name": "Brisbane",
+    "lat": 37.67575,
+    "lon": -122.383302,
+    "population": 4667
+  },
+  {
+    "name": "Buellton",
+    "lat": 34.615497,
+    "lon": -120.194237,
+    "population": 5023
+  },
+  {
+    "name": "Buena Park",
+    "lat": 33.857353,
+    "lon": -118.007373,
+    "population": 82611
+  },
+  {
+    "name": "Burbank",
+    "lat": 34.190079,
+    "lon": -118.326405,
+    "population": 103533
+  },
+  {
+    "name": "Burlingame",
+    "lat": 37.589952,
+    "lon": -122.363342,
+    "population": 30885
+  },
+  {
+    "name": "Calabasas",
+    "lat": 34.134252,
+    "lon": -118.666455,
+    "population": 22256
+  },
+  {
+    "name": "Calexico",
+    "lat": 32.684859,
+    "lon": -115.494738,
+    "population": 38744
+  },
+  {
+    "name": "California City",
+    "lat": 35.14659,
+    "lon": -117.869346,
+    "population": 13174
+  },
+  {
+    "name": "Calimesa",
+    "lat": 33.987349,
+    "lon": -117.05424,
+    "population": 11150
+  },
+  {
+    "name": "Calipatria",
+    "lat": 33.168651,
+    "lon": -115.485641,
+    "population": 6522
+  },
+  {
+    "name": "Calistoga",
+    "lat": 38.581408,
+    "lon": -122.582696,
+    "population": 5022
+  },
+  {
+    "name": "Camarillo",
+    "lat": 34.221823,
+    "lon": -119.032154,
+    "population": 69881
+  },
+  {
+    "name": "Campbell",
+    "lat": 37.280244,
+    "lon": -121.953296,
+    "population": 42895
+  },
+  {
+    "name": "Canyon Lake",
+    "lat": 33.688302,
+    "lon": -117.263547,
+    "population": 11161
+  },
+  {
+    "name": "Capitola",
+    "lat": 36.976083,
+    "lon": -121.954012,
+    "population": 9503
+  },
+  {
+    "name": "Carlsbad",
+    "lat": 33.129284,
+    "lon": -117.284183,
+    "population": 113575
+  },
+  {
+    "name": "Carmel-by-the-Sea",
+    "lat": 36.552881,
+    "lon": -121.921919,
+    "population": 3124
+  },
+  {
+    "name": "Carpinteria",
+    "lat": 34.385234,
+    "lon": -119.500759,
+    "population": 12876
+  },
+  {
+    "name": "Carson",
+    "lat": 33.840367,
+    "lon": -118.249574,
+    "population": 91358
+  },
+  {
+    "name": "Cathedral City",
+    "lat": 33.835487,
+    "lon": -116.463103,
+    "population": 52517
+  },
+  {
+    "name": "Ceres",
+    "lat": 37.598786,
+    "lon": -120.968081,
+    "population": 49253
+  },
+  {
+    "name": "Cerritos",
+    "lat": 33.867745,
+    "lon": -118.069471,
+    "population": 46851
+  },
+  {
+    "name": "Chico",
+    "lat": 39.758951,
+    "lon": -121.81772,
+    "population": 102911
+  },
+  {
+    "name": "Chino",
+    "lat": 33.975627,
+    "lon": -117.667351,
+    "population": 94010
+  },
+  {
+    "name": "Chino Hills",
+    "lat": 33.942969,
+    "lon": -117.725648,
+    "population": 77418
+  },
+  {
+    "name": "Chowchilla",
+    "lat": 37.116104,
+    "lon": -120.241978,
+    "population": 19191
+  },
+  {
+    "name": "Chula Vista",
+    "lat": 32.62767,
+    "lon": -117.01517,
+    "population": 278546
+  },
+  {
+    "name": "Citrus Heights",
+    "lat": 38.69481,
+    "lon": -121.287953,
+    "population": 86909
+  },
+  {
+    "name": "Claremont",
+    "lat": 34.124926,
+    "lon": -117.71392,
+    "population": 36139
+  },
+  {
+    "name": "Clayton",
+    "lat": 37.940322,
+    "lon": -121.930075,
+    "population": 10933
+  },
+  {
+    "name": "Clearlake",
+    "lat": 38.960045,
+    "lon": -122.633232,
+    "population": 16636
+  },
+  {
+    "name": "Cloverdale",
+    "lat": 38.794795,
+    "lon": -123.014703,
+    "population": 8784
+  },
+  {
+    "name": "Clovis",
+    "lat": 36.827809,
+    "lon": -119.681843,
+    "population": 127993
+  },
+  {
+    "name": "Coachella",
+    "lat": 33.69038,
+    "lon": -116.143128,
+    "population": 45165
+  },
+  {
+    "name": "Coalinga",
+    "lat": 36.133014,
+    "lon": -120.339005,
+    "population": 16722
+  },
+  {
+    "name": "Colfax",
+    "lat": 39.093799,
+    "lon": -120.953222,
+    "population": 2058
+  },
+  {
+    "name": "Colma",
+    "lat": 37.676697,
+    "lon": -122.452821,
+    "population": 1428
+  },
+  {
+    "name": "Colton",
+    "lat": 34.054525,
+    "lon": -117.325029,
+    "population": 53528
+  },
+  {
+    "name": "Colusa",
+    "lat": 39.200023,
+    "lon": -122.009481,
+    "population": 6589
+  },
+  {
+    "name": "Commerce",
+    "lat": 33.994523,
+    "lon": -118.149952,
+    "population": 11882
+  },
+  {
+    "name": "Compton",
+    "lat": 33.894047,
+    "lon": -118.227469,
+    "population": 91129
+  },
+  {
+    "name": "Concord",
+    "lat": 37.972184,
+    "lon": -122.001587,
+    "population": 124016
+  },
+  {
+    "name": "Corcoran",
+    "lat": 36.084057,
+    "lon": -119.561268,
+    "population": 22627
+  },
+  {
+    "name": "Corning",
+    "lat": 39.9282,
+    "lon": -122.182009,
+    "population": 8131
+  },
+  {
+    "name": "Corona",
+    "lat": 33.861969,
+    "lon": -117.565495,
+    "population": 161540
+  },
+  {
+    "name": "Coronado",
+    "lat": 32.656721,
+    "lon": -117.156376,
+    "population": 18031
+  },
+  {
+    "name": "Corte Madera",
+    "lat": 37.931846,
+    "lon": -122.507738,
+    "population": 10006
+  },
+  {
+    "name": "Costa Mesa",
+    "lat": 33.665905,
+    "lon": -117.912336,
+    "population": 109131
+  },
+  {
+    "name": "Cotati",
+    "lat": 38.328492,
+    "lon": -122.710049,
+    "population": 7403
+  },
+  {
+    "name": "Covina",
+    "lat": 34.090475,
+    "lon": -117.882143,
+    "population": 49245
+  },
+  {
+    "name": "Crescent City",
+    "lat": 41.764514,
+    "lon": -124.200779,
+    "population": 6209
+  },
+  {
+    "name": "Cudahy",
+    "lat": 33.964003,
+    "lon": -118.182561,
+    "population": 21694
+  },
+  {
+    "name": "Culver City",
+    "lat": 34.00582,
+    "lon": -118.396781,
+    "population": 39883
+  },
+  {
+    "name": "Cupertino",
+    "lat": 37.3194,
+    "lon": -122.044957,
+    "population": 58710
+  },
+  {
+    "name": "Cypress",
+    "lat": 33.818477,
+    "lon": -118.038307,
+    "population": 49286
+  },
+  {
+    "name": "Daly City",
+    "lat": 37.701684,
+    "lon": -122.464968,
+    "population": 101418
+  },
+  {
+    "name": "Dana Point",
+    "lat": 33.475452,
+    "lon": -117.693087,
+    "population": 32585
+  },
+  {
+    "name": "Danville",
+    "lat": 37.812142,
+    "lon": -121.969824,
+    "population": 43410
+  },
+  {
+    "name": "Davis",
+    "lat": 38.556147,
+    "lon": -121.737793,
+    "population": 67125
+  },
+  {
+    "name": "Delano",
+    "lat": 35.76643,
+    "lon": -119.264221,
+    "population": 53198
+  },
+  {
+    "name": "Del Mar",
+    "lat": 32.963945,
+    "lon": -117.259804,
+    "population": 3902
+  },
+  {
+    "name": "Del Rey Oaks",
+    "lat": 36.589699,
+    "lon": -121.829527,
+    "population": 1553
+  },
+  {
+    "name": "Desert Hot Springs",
+    "lat": 33.957591,
+    "lon": -116.542284,
+    "population": 33917
+  },
+  {
+    "name": "Diamond Bar",
+    "lat": 34.001573,
+    "lon": -117.817601,
+    "population": 52292
+  },
+  {
+    "name": "Dinuba",
+    "lat": 36.545096,
+    "lon": -119.398882,
+    "population": 25833
+  },
+  {
+    "name": "Dixon",
+    "lat": 38.447512,
+    "lon": -121.824223,
+    "population": 20296
+  },
+  {
+    "name": "Dorris",
+    "lat": 41.964965,
+    "lon": -121.920387,
+    "population": 817
+  },
+  {
+    "name": "Dos Palos",
+    "lat": 36.985424,
+    "lon": -120.633845,
+    "population": 5759
+  },
+  {
+    "name": "Downey",
+    "lat": 33.938237,
+    "lon": -118.130856,
+    "population": 109368
+  },
+  {
+    "name": "Duarte",
+    "lat": 34.160967,
+    "lon": -117.950447,
+    "population": 23493
+  },
+  {
+    "name": "Dublin",
+    "lat": 37.716137,
+    "lon": -121.896229,
+    "population": 70544
+  },
+  {
+    "name": "Dunsmuir",
+    "lat": 41.231526,
+    "lon": -122.270939,
+    "population": 1618
+  },
+  {
+    "name": "East Palo Alto",
+    "lat": 37.46778,
+    "lon": -122.13255,
+    "population": 29296
+  },
+  {
+    "name": "Eastvale",
+    "lat": 33.963274,
+    "lon": -117.582369,
+    "population": 70751
+  },
+  {
+    "name": "El Cajon",
+    "lat": 32.801673,
+    "lon": -116.960468,
+    "population": 103291
+  },
+  {
+    "name": "El Centro",
+    "lat": 32.786351,
+    "lon": -115.560206,
+    "population": 44230
+  },
+  {
+    "name": "El Cerrito",
+    "lat": 37.919574,
+    "lon": -122.302519,
+    "population": 26409
+  },
+  {
+    "name": "Elk Grove",
+    "lat": 38.414621,
+    "lon": -121.384961,
+    "population": 182797
+  },
+  {
+    "name": "El Monte",
+    "lat": 34.074633,
+    "lon": -118.029136,
+    "population": 104639
+  },
+  {
+    "name": "El Paso de Robles (Paso Robles)",
+    "lat": 35.628513,
+    "lon": -120.650356,
+    "population": 31568
+  },
+  {
+    "name": "El Segundo",
+    "lat": 33.910367,
+    "lon": -118.425079,
+    "population": 16544
+  },
+  {
+    "name": "Emeryville",
+    "lat": 37.838473,
+    "lon": -122.301682,
+    "population": 13912
+  },
+  {
+    "name": "Encinitas",
+    "lat": 33.050632,
+    "lon": -117.263616,
+    "population": 61137
+  },
+  {
+    "name": "Escalon",
+    "lat": 37.791336,
+    "lon": -120.999643,
+    "population": 7453
+  },
+  {
+    "name": "Escondido",
+    "lat": 33.133053,
+    "lon": -117.074043,
+    "population": 148847
+  },
+  {
+    "name": "Etna",
+    "lat": 41.458199,
+    "lon": -122.895819,
+    "population": 643
+  },
+  {
+    "name": "Eureka",
+    "lat": 40.797594,
+    "lon": -124.154191,
+    "population": 25412
+  },
+  {
+    "name": "Exeter",
+    "lat": 36.294137,
+    "lon": -119.145953,
+    "population": 10186
+  },
+  {
+    "name": "Fairfax",
+    "lat": 37.988532,
+    "lon": -122.595208,
+    "population": 7476
+  },
+  {
+    "name": "Fairfield",
+    "lat": 38.261965,
+    "lon": -122.032389,
+    "population": 122646
+  },
+  {
+    "name": "Farmersville",
+    "lat": 36.304739,
+    "lon": -119.208605,
+    "population": 10501
+  },
+  {
+    "name": "Ferndale",
+    "lat": 40.578144,
+    "lon": -124.261247,
+    "population": 1361
+  },
+  {
+    "name": "Fillmore",
+    "lat": 34.398958,
+    "lon": -118.91746,
+    "population": 17216
+  },
+  {
+    "name": "Firebaugh",
+    "lat": 36.853745,
+    "lon": -120.453746,
+    "population": 8424
+  },
+  {
+    "name": "Folsom",
+    "lat": 38.666597,
+    "lon": -121.141635,
+    "population": 88091
+  },
+  {
+    "name": "Fontana",
+    "lat": 34.109686,
+    "lon": -117.462888,
+    "population": 218455
+  },
+  {
+    "name": "Fort Bragg",
+    "lat": 39.439803,
+    "lon": -123.801757,
+    "population": 7117
+  },
+  {
+    "name": "Fort Jones",
+    "lat": 41.608452,
+    "lon": -122.841066,
+    "population": 669
+  },
+  {
+    "name": "Fortuna",
+    "lat": 40.587084,
+    "lon": -124.142161,
+    "population": 12114
+  },
+  {
+    "name": "Foster City",
+    "lat": 37.56482,
+    "lon": -122.250782,
+    "population": 32657
+  },
+  {
+    "name": "Fountain Valley",
+    "lat": 33.710582,
+    "lon": -117.951129,
+    "population": 56036
+  },
+  {
+    "name": "Fowler",
+    "lat": 36.62446,
+    "lon": -119.674682,
+    "population": 7470
+  },
+  {
+    "name": "Fremont",
+    "lat": 37.49446,
+    "lon": -121.94115,
+    "population": 228192
+  },
+  {
+    "name": "Fresno",
+    "lat": 36.782684,
+    "lon": -119.793359,
+    "population": 550105
+  },
+  {
+    "name": "Fullerton",
+    "lat": 33.885716,
+    "lon": -117.928025,
+    "population": 140054
+  },
+  {
+    "name": "Galt",
+    "lat": 38.268458,
+    "lon": -121.298952,
+    "population": 26589
+  },
+  {
+    "name": "Gardena",
+    "lat": 33.894417,
+    "lon": -118.307522,
+    "population": 58921
+  },
+  {
+    "name": "Garden Grove",
+    "lat": 33.778782,
+    "lon": -117.960472,
+    "population": 172361
+  },
+  {
+    "name": "Gilroy",
+    "lat": 37.006407,
+    "lon": -121.585321,
+    "population": 60390
+  },
+  {
+    "name": "Glendale",
+    "lat": 34.181393,
+    "lon": -118.24583,
+    "population": 187823
+  },
+  {
+    "name": "Glendora",
+    "lat": 34.144964,
+    "lon": -117.847804,
+    "population": 50101
+  },
+  {
+    "name": "Goleta",
+    "lat": 34.435441,
+    "lon": -119.858946,
+    "population": 32611
+  },
+  {
+    "name": "Gonzales",
+    "lat": 36.50524,
+    "lon": -121.442016,
+    "population": 8431
+  },
+  {
+    "name": "Grand Terrace",
+    "lat": 34.03116,
+    "lon": -117.313192,
+    "population": 12979
+  },
+  {
+    "name": "Grass Valley",
+    "lat": 39.220305,
+    "lon": -121.052654,
+    "population": 14085
+  },
+  {
+    "name": "Greenfield",
+    "lat": 36.323977,
+    "lon": -121.243699,
+    "population": 21042
+  },
+  {
+    "name": "Gridley",
+    "lat": 39.362883,
+    "lon": -121.697543,
+    "population": 7355
+  },
+  {
+    "name": "Grover Beach",
+    "lat": 35.120888,
+    "lon": -120.619664,
+    "population": 12534
+  },
+  {
+    "name": "Guadalupe",
+    "lat": 34.964929,
+    "lon": -120.573127,
+    "population": 8735
+  },
+  {
+    "name": "Gustine",
+    "lat": 37.252549,
+    "lon": -120.995513,
+    "population": 6138
+  },
+  {
+    "name": "Half Moon Bay",
+    "lat": 37.467319,
+    "lon": -122.440485,
+    "population": 11324
+  },
+  {
+    "name": "Hanford",
+    "lat": 36.328141,
+    "lon": -119.654773,
+    "population": 60594
+  },
+  {
+    "name": "Hawaiian Gardens",
+    "lat": 33.830482,
+    "lon": -118.073451,
+    "population": 13457
+  },
+  {
+    "name": "Hawthorne",
+    "lat": 33.914775,
+    "lon": -118.348083,
+    "population": 83633
+  },
+  {
+    "name": "Hayward",
+    "lat": 37.626826,
+    "lon": -122.104015,
+    "population": 158440
+  },
+  {
+    "name": "Healdsburg",
+    "lat": 38.622526,
+    "lon": -122.865133,
+    "population": 11231
+  },
+  {
+    "name": "Hemet",
+    "lat": 33.734068,
+    "lon": -116.996808,
+    "population": 92912
+  },
+  {
+    "name": "Hercules",
+    "lat": 38.021427,
+    "lon": -122.288929,
+    "population": 26499
+  },
+  {
+    "name": "Hermosa Beach",
+    "lat": 33.869819,
+    "lon": -118.405296,
+    "population": 18687
+  },
+  {
+    "name": "Hesperia",
+    "lat": 34.397038,
+    "lon": -117.315198,
+    "population": 101836
+  },
+  {
+    "name": "Hidden Hills",
+    "lat": 34.163744,
+    "lon": -118.66121,
+    "population": 1689
+  },
+  {
+    "name": "Highland",
+    "lat": 34.113473,
+    "lon": -117.165729,
+    "population": 56499
+  },
+  {
+    "name": "Hillsborough",
+    "lat": 37.557206,
+    "lon": -122.358541,
+    "population": 11171
+  },
+  {
+    "name": "Hollister",
+    "lat": 36.855618,
+    "lon": -121.399544,
+    "population": 45033
+  },
+  {
+    "name": "Holtville",
+    "lat": 32.813781,
+    "lon": -115.378319,
+    "population": 5612
+  },
+  {
+    "name": "Hughson",
+    "lat": 37.602135,
+    "lon": -120.866004,
+    "population": 7903
+  },
+  {
+    "name": "Huntington Beach",
+    "lat": 33.698007,
+    "lon": -118.003834,
+    "population": 193151
+  },
+  {
+    "name": "Huntington Park",
+    "lat": 33.979248,
+    "lon": -118.217438,
+    "population": 52166
+  },
+  {
+    "name": "Huron",
+    "lat": 36.204381,
+    "lon": -120.095119,
+    "population": 6737
+  },
+  {
+    "name": "Imperial",
+    "lat": 32.838801,
+    "lon": -115.572012,
+    "population": 22102
+  },
+  {
+    "name": "Imperial Beach",
+    "lat": 32.565354,
+    "lon": -117.114567,
+    "population": 25568
+  },
+  {
+    "name": "Indian Wells",
+    "lat": 33.699892,
+    "lon": -116.32955,
+    "population": 4989
+  },
+  {
+    "name": "Indio",
+    "lat": 33.731639,
+    "lon": -116.235971,
+    "population": 94275
+  },
+  {
+    "name": "Industry",
+    "lat": 34.026232,
+    "lon": -117.940327,
+    "population": 256
+  },
+  {
+    "name": "Inglewood",
+    "lat": 33.956068,
+    "lon": -118.344274,
+    "population": 102774
+  },
+  {
+    "name": "Ione",
+    "lat": 38.362862,
+    "lon": -120.947685,
+    "population": 9411
+  },
+  {
+    "name": "Irvine",
+    "lat": 33.678399,
+    "lon": -117.771254,
+    "population": 318683
+  },
+  {
+    "name": "Irwindale",
+    "lat": 34.111855,
+    "lon": -117.963614,
+    "population": 1459
+  },
+  {
+    "name": "Isleton",
+    "lat": 38.161252,
+    "lon": -121.604958,
+    "population": 781
+  },
+  {
+    "name": "Jackson",
+    "lat": 38.348489,
+    "lon": -120.772822,
+    "population": 5079
+  },
+  {
+    "name": "Jurupa Valley",
+    "lat": 34.002591,
+    "lon": -117.467612,
+    "population": 108154
+  },
+  {
+    "name": "Kerman",
+    "lat": 36.724911,
+    "lon": -120.06258,
+    "population": 17497
+  },
+  {
+    "name": "King City",
+    "lat": 36.216283,
+    "lon": -121.131962,
+    "population": 13920
+  },
+  {
+    "name": "Kingsburg",
+    "lat": 36.525193,
+    "lon": -119.566403,
+    "population": 13128
+  },
+  {
+    "name": "La Ca\u00c3\u00b1ada Flintridge",
+    "lat": 34.20969,
+    "lon": -118.200139,
+    "population": 19621
+  },
+  {
+    "name": "Lafayette",
+    "lat": 37.891004,
+    "lon": -122.119529,
+    "population": 25371
+  },
+  {
+    "name": "Laguna Beach",
+    "lat": 33.54337,
+    "lon": -117.761801,
+    "population": 22564
+  },
+  {
+    "name": "Laguna Hills",
+    "lat": 33.591216,
+    "lon": -117.697621,
+    "population": 30378
+  },
+  {
+    "name": "Laguna Niguel",
+    "lat": 33.528654,
+    "lon": -117.701253,
+    "population": 64185
+  },
+  {
+    "name": "Laguna Woods",
+    "lat": 33.612058,
+    "lon": -117.730319,
+    "population": 17058
+  },
+  {
+    "name": "La Habra",
+    "lat": 33.927927,
+    "lon": -117.951554,
+    "population": 61391
+  },
+  {
+    "name": "La Habra Heights",
+    "lat": 33.958959,
+    "lon": -117.948973,
+    "population": 5382
+  },
+  {
+    "name": "Lake Elsinore",
+    "lat": 33.685956,
+    "lon": -117.335404,
+    "population": 73595
+  },
+  {
+    "name": "Lake Forest",
+    "lat": 33.654946,
+    "lon": -117.675848,
+    "population": 87159
+  },
+  {
+    "name": "Lakeport",
+    "lat": 39.038333,
+    "lon": -122.922633,
+    "population": 5104
+  },
+  {
+    "name": "Lakewood",
+    "lat": 33.847135,
+    "lon": -118.121894,
+    "population": 78494
+  },
+  {
+    "name": "La Mesa",
+    "lat": 32.769495,
+    "lon": -117.021923,
+    "population": 60767
+  },
+  {
+    "name": "La Mirada",
+    "lat": 33.902045,
+    "lon": -118.008961,
+    "population": 46367
+  },
+  {
+    "name": "Lancaster",
+    "lat": 34.693558,
+    "lon": -118.175305,
+    "population": 167426
+  },
+  {
+    "name": "La Palma",
+    "lat": 33.850616,
+    "lon": -118.039565,
+    "population": 15092
+  },
+  {
+    "name": "La Puente",
+    "lat": 34.032333,
+    "lon": -117.95352,
+    "population": 36670
+  },
+  {
+    "name": "La Quinta",
+    "lat": 33.641767,
+    "lon": -116.273943,
+    "population": 39907
+  },
+  {
+    "name": "Larkspur",
+    "lat": 37.940544,
+    "lon": -122.530229,
+    "population": 12807
+  },
+  {
+    "name": "Lathrop",
+    "lat": 37.808666,
+    "lon": -121.317765,
+    "population": 40860
+  },
+  {
+    "name": "La Verne",
+    "lat": 34.120521,
+    "lon": -117.769928,
+    "population": 30192
+  },
+  {
+    "name": "Lawndale",
+    "lat": 33.888435,
+    "lon": -118.353143,
+    "population": 30160
+  },
+  {
+    "name": "Lemon Grove",
+    "lat": 32.733071,
+    "lon": -117.034413,
+    "population": 27867
+  },
+  {
+    "name": "Lemoore",
+    "lat": 36.29528,
+    "lon": -119.797268,
+    "population": 27057
+  },
+  {
+    "name": "Lincoln",
+    "lat": 38.874464,
+    "lon": -121.292886,
+    "population": 56268
+  },
+  {
+    "name": "Lindsay",
+    "lat": 36.209096,
+    "lon": -119.093259,
+    "population": 12706
+  },
+  {
+    "name": "Live Oak",
+    "lat": 39.278802,
+    "lon": -121.662439,
+    "population": 9503
+  },
+  {
+    "name": "Livermore",
+    "lat": 37.686977,
+    "lon": -121.759781,
+    "population": 84867
+  },
+  {
+    "name": "Livingston",
+    "lat": 37.387281,
+    "lon": -120.724943,
+    "population": 14767
+  },
+  {
+    "name": "Lodi",
+    "lat": 38.12161,
+    "lon": -121.290765,
+    "population": 68642
+  },
+  {
+    "name": "Loma Linda",
+    "lat": 34.043287,
+    "lon": -117.246647,
+    "population": 25197
+  },
+  {
+    "name": "Lomita",
+    "lat": 33.793306,
+    "lon": -118.317455,
+    "population": 19841
+  },
+  {
+    "name": "Lompoc",
+    "lat": 34.662689,
+    "lon": -120.470837,
+    "population": 43594
+  },
+  {
+    "name": "Long Beach",
+    "lat": 33.780791,
+    "lon": -118.16818,
+    "population": 450901
+  },
+  {
+    "name": "Loomis",
+    "lat": 38.809358,
+    "lon": -121.195383,
+    "population": 6939
+  },
+  {
+    "name": "Los Alamitos",
+    "lat": 33.796913,
+    "lon": -118.061234,
+    "population": 11846
+  },
+  {
+    "name": "Los Altos",
+    "lat": 37.368431,
+    "lon": -122.09657,
+    "population": 30864
+  },
+  {
+    "name": "Los Altos Hills",
+    "lat": 37.366808,
+    "lon": -122.13865,
+    "population": 8435
+  },
+  {
+    "name": "Los Angeles",
+    "lat": 34.019394,
+    "lon": -118.410825,
+    "population": 3878704
+  },
+  {
+    "name": "Los Banos",
+    "lat": 37.063184,
+    "lon": -120.840304,
+    "population": 48684
+  },
+  {
+    "name": "Los Gatos",
+    "lat": 37.229944,
+    "lon": -121.956874,
+    "population": 32952
+  },
+  {
+    "name": "Loyalton",
+    "lat": 39.676855,
+    "lon": -120.244811,
+    "population": 712
+  },
+  {
+    "name": "Lynwood",
+    "lat": 33.923959,
+    "lon": -118.201655,
+    "population": 63596
+  },
+  {
+    "name": "McFarland",
+    "lat": 35.667286,
+    "lon": -119.230722,
+    "population": 14365
+  },
+  {
+    "name": "Madera",
+    "lat": 36.966193,
+    "lon": -120.085855,
+    "population": 69094
+  },
+  {
+    "name": "Malibu",
+    "lat": 34.02586,
+    "lon": -118.759643,
+    "population": 10298
+  },
+  {
+    "name": "Mammoth Lakes",
+    "lat": 37.624435,
+    "lon": -118.988432,
+    "population": 7124
+  },
+  {
+    "name": "Manhattan Beach",
+    "lat": 33.90087,
+    "lon": -118.420715,
+    "population": 33453
+  },
+  {
+    "name": "Manteca",
+    "lat": 37.792839,
+    "lon": -121.226076,
+    "population": 94292
+  },
+  {
+    "name": "Maricopa",
+    "lat": 35.050942,
+    "lon": -119.406605,
+    "population": 1012
+  },
+  {
+    "name": "Marina",
+    "lat": 36.680256,
+    "lon": -121.789368,
+    "population": 23047
+  },
+  {
+    "name": "Martinez",
+    "lat": 37.998116,
+    "lon": -122.114419,
+    "population": 37006
+  },
+  {
+    "name": "Marysville",
+    "lat": 39.151535,
+    "lon": -121.583374,
+    "population": 12714
+  },
+  {
+    "name": "Maywood",
+    "lat": 33.988548,
+    "lon": -118.187707,
+    "population": 23838
+  },
+  {
+    "name": "Mendota",
+    "lat": 36.757595,
+    "lon": -120.380474,
+    "population": 12623
+  },
+  {
+    "name": "Menifee",
+    "lat": 33.689858,
+    "lon": -117.184383,
+    "population": 117041
+  },
+  {
+    "name": "Menlo Park",
+    "lat": 37.479731,
+    "lon": -122.148055,
+    "population": 33040
+  },
+  {
+    "name": "Merced",
+    "lat": 37.31138,
+    "lon": -120.470408,
+    "population": 96073
+  },
+  {
+    "name": "Millbrae",
+    "lat": 37.59897,
+    "lon": -122.401991,
+    "population": 23321
+  },
+  {
+    "name": "Mill Valley",
+    "lat": 37.908122,
+    "lon": -122.542325,
+    "population": 13904
+  },
+  {
+    "name": "Milpitas",
+    "lat": 37.433136,
+    "lon": -121.890934,
+    "population": 79746
+  },
+  {
+    "name": "Mission Viejo",
+    "lat": 33.609335,
+    "lon": -117.656471,
+    "population": 91601
+  },
+  {
+    "name": "Modesto",
+    "lat": 37.637533,
+    "lon": -121.003049,
+    "population": 220592
+  },
+  {
+    "name": "Monrovia",
+    "lat": 34.163984,
+    "lon": -117.984646,
+    "population": 37787
+  },
+  {
+    "name": "Montague",
+    "lat": 41.727088,
+    "lon": -122.530511,
+    "population": 1170
+  },
+  {
+    "name": "Montclair",
+    "lat": 34.071493,
+    "lon": -117.69808,
+    "population": 37650
+  },
+  {
+    "name": "Montebello",
+    "lat": 34.015444,
+    "lon": -118.111012,
+    "population": 60617
+  },
+  {
+    "name": "Monterey",
+    "lat": 36.601193,
+    "lon": -121.88311,
+    "population": 29015
+  },
+  {
+    "name": "Monterey Park",
+    "lat": 34.04838,
+    "lon": -118.133165,
+    "population": 57996
+  },
+  {
+    "name": "Monte Sereno",
+    "lat": 37.24041,
+    "lon": -121.988235,
+    "population": 3563
+  },
+  {
+    "name": "Moorpark",
+    "lat": 34.285942,
+    "lon": -118.87704,
+    "population": 35621
+  },
+  {
+    "name": "Moraga",
+    "lat": 37.845693,
+    "lon": -122.123217,
+    "population": 16698
+  },
+  {
+    "name": "Moreno Valley",
+    "lat": 33.923253,
+    "lon": -117.205685,
+    "population": 213919
+  },
+  {
+    "name": "Morgan Hill",
+    "lat": 37.132495,
+    "lon": -121.641891,
+    "population": 45952
+  },
+  {
+    "name": "Morro Bay",
+    "lat": 35.366773,
+    "lon": -120.868289,
+    "population": 10591
+  },
+  {
+    "name": "Mountain House",
+    "lat": 37.779716,
+    "lon": -121.537195,
+    "population": 24499
+  },
+  {
+    "name": "Mountain View",
+    "lat": 37.399686,
+    "lon": -122.079269,
+    "population": 87316
+  },
+  {
+    "name": "Mount Shasta",
+    "lat": 41.32088,
+    "lon": -122.315481,
+    "population": 3124
+  },
+  {
+    "name": "Murrieta",
+    "lat": 33.573214,
+    "lon": -117.191007,
+    "population": 112539
+  },
+  {
+    "name": "Napa",
+    "lat": 38.297872,
+    "lon": -122.300741,
+    "population": 76921
+  },
+  {
+    "name": "National City",
+    "lat": 32.665217,
+    "lon": -117.098784,
+    "population": 58460
+  },
+  {
+    "name": "Needles",
+    "lat": 34.813426,
+    "lon": -114.626639,
+    "population": 4839
+  },
+  {
+    "name": "Nevada City",
+    "lat": 39.259608,
+    "lon": -121.033326,
+    "population": 3195
+  },
+  {
+    "name": "Newark",
+    "lat": 37.504253,
+    "lon": -122.03191,
+    "population": 46254
+  },
+  {
+    "name": "Newman",
+    "lat": 37.316132,
+    "lon": -121.021447,
+    "population": 12292
+  },
+  {
+    "name": "Newport Beach",
+    "lat": 33.626595,
+    "lon": -117.865392,
+    "population": 82970
+  },
+  {
+    "name": "Norco",
+    "lat": 33.925519,
+    "lon": -117.551958,
+    "population": 25400
+  },
+  {
+    "name": "Norwalk",
+    "lat": 33.9076,
+    "lon": -118.083453,
+    "population": 98230
+  },
+  {
+    "name": "Novato",
+    "lat": 38.085087,
+    "lon": -122.548272,
+    "population": 52311
+  },
+  {
+    "name": "Oakdale",
+    "lat": 37.761666,
+    "lon": -120.846434,
+    "population": 23209
+  },
+  {
+    "name": "Oakland",
+    "lat": 37.769846,
+    "lon": -122.22569,
+    "population": 443554
+  },
+  {
+    "name": "Oakley",
+    "lat": 37.996149,
+    "lon": -121.693624,
+    "population": 47158
+  },
+  {
+    "name": "Oceanside",
+    "lat": 33.224601,
+    "lon": -117.306291,
+    "population": 170941
+  },
+  {
+    "name": "Ojai",
+    "lat": 34.449199,
+    "lon": -119.246664,
+    "population": 7563
+  },
+  {
+    "name": "Ontario",
+    "lat": 34.037042,
+    "lon": -117.605956,
+    "population": 185285
+  },
+  {
+    "name": "Orange",
+    "lat": 33.786971,
+    "lon": -117.861265,
+    "population": 137941
+  },
+  {
+    "name": "Orange Cove",
+    "lat": 36.621371,
+    "lon": -119.318737,
+    "population": 9708
+  },
+  {
+    "name": "Orinda",
+    "lat": 37.88161,
+    "lon": -122.168595,
+    "population": 19573
+  },
+  {
+    "name": "Orland",
+    "lat": 39.746146,
+    "lon": -122.185731,
+    "population": 8605
+  },
+  {
+    "name": "Oroville",
+    "lat": 39.495151,
+    "lon": -121.559937,
+    "population": 19712
+  },
+  {
+    "name": "Oxnard",
+    "lat": 34.199436,
+    "lon": -119.207515,
+    "population": 200616
+  },
+  {
+    "name": "Pacifica",
+    "lat": 37.606598,
+    "lon": -122.47723,
+    "population": 37056
+  },
+  {
+    "name": "Pacific Grove",
+    "lat": 36.622577,
+    "lon": -121.92643,
+    "population": 14851
+  },
+  {
+    "name": "Palmdale",
+    "lat": 34.591038,
+    "lon": -118.105403,
+    "population": 162536
+  },
+  {
+    "name": "Palm Desert",
+    "lat": 33.737635,
+    "lon": -116.364145,
+    "population": 53147
+  },
+  {
+    "name": "Palm Springs",
+    "lat": 33.803361,
+    "lon": -116.53828,
+    "population": 45453
+  },
+  {
+    "name": "Palo Alto",
+    "lat": 37.39652,
+    "lon": -122.143088,
+    "population": 67658
+  },
+  {
+    "name": "Palos Verdes Estates",
+    "lat": 33.774271,
+    "lon": -118.425754,
+    "population": 12668
+  },
+  {
+    "name": "Paradise",
+    "lat": 39.754192,
+    "lon": -121.6064,
+    "population": 9114
+  },
+  {
+    "name": "Paramount",
+    "lat": 33.898883,
+    "lon": -118.166629,
+    "population": 51169
+  },
+  {
+    "name": "Parlier",
+    "lat": 36.608899,
+    "lon": -119.543656,
+    "population": 14429
+  },
+  {
+    "name": "Pasadena",
+    "lat": 34.160602,
+    "lon": -118.137954,
+    "population": 137195
+  },
+  {
+    "name": "Patterson",
+    "lat": 37.475876,
+    "lon": -121.153882,
+    "population": 25495
+  },
+  {
+    "name": "Perris",
+    "lat": 33.789849,
+    "lon": -117.222171,
+    "population": 83032
+  },
+  {
+    "name": "Petaluma",
+    "lat": 38.242251,
+    "lon": -122.628769,
+    "population": 59393
+  },
+  {
+    "name": "Pico Rivera",
+    "lat": 33.989524,
+    "lon": -118.089295,
+    "population": 59363
+  },
+  {
+    "name": "Piedmont",
+    "lat": 37.822545,
+    "lon": -122.230024,
+    "population": 10816
+  },
+  {
+    "name": "Pinole",
+    "lat": 38.001702,
+    "lon": -122.318488,
+    "population": 18663
+  },
+  {
+    "name": "Pismo Beach",
+    "lat": 35.153173,
+    "lon": -120.673874,
+    "population": 7984
+  },
+  {
+    "name": "Pittsburg",
+    "lat": 38.01769,
+    "lon": -121.900395,
+    "population": 77131
+  },
+  {
+    "name": "Placentia",
+    "lat": 33.881158,
+    "lon": -117.854783,
+    "population": 53395
+  },
+  {
+    "name": "Placerville",
+    "lat": 38.731116,
+    "lon": -120.797677,
+    "population": 10695
+  },
+  {
+    "name": "Pleasant Hill",
+    "lat": 37.954163,
+    "lon": -122.075772,
+    "population": 34169
+  },
+  {
+    "name": "Pleasanton",
+    "lat": 37.667185,
+    "lon": -121.88123,
+    "population": 75664
+  },
+  {
+    "name": "Plymouth",
+    "lat": 38.471741,
+    "lon": -120.857194,
+    "population": 1137
+  },
+  {
+    "name": "Point Arena",
+    "lat": 38.912306,
+    "lon": -123.695609,
+    "population": 449
+  },
+  {
+    "name": "Pomona",
+    "lat": 34.058494,
+    "lon": -117.761091,
+    "population": 147966
+  },
+  {
+    "name": "Porterville",
+    "lat": 36.063542,
+    "lon": -119.0336,
+    "population": 63517
+  },
+  {
+    "name": "Port Hueneme",
+    "lat": 34.162143,
+    "lon": -119.204177,
+    "population": 21325
+  },
+  {
+    "name": "Portola",
+    "lat": 39.820799,
+    "lon": -120.474293,
+    "population": 2086
+  },
+  {
+    "name": "Portola Valley",
+    "lat": 37.365191,
+    "lon": -122.232724,
+    "population": 4282
+  },
+  {
+    "name": "Poway",
+    "lat": 32.987677,
+    "lon": -117.021814,
+    "population": 49435
+  },
+  {
+    "name": "Rancho Cordova",
+    "lat": 38.577079,
+    "lon": -121.236187,
+    "population": 84113
+  },
+  {
+    "name": "Rancho Cucamonga",
+    "lat": 34.130306,
+    "lon": -117.566067,
+    "population": 176675
+  },
+  {
+    "name": "Rancho Mirage",
+    "lat": 33.763838,
+    "lon": -116.430388,
+    "population": 18001
+  },
+  {
+    "name": "Rancho Palos Verdes",
+    "lat": 33.738517,
+    "lon": -118.369685,
+    "population": 40064
+  },
+  {
+    "name": "Rancho Santa Margarita",
+    "lat": 33.632332,
+    "lon": -117.599008,
+    "population": 46353
+  },
+  {
+    "name": "Red Bluff",
+    "lat": 40.173515,
+    "lon": -122.241525,
+    "population": 14286
+  },
+  {
+    "name": "Redding",
+    "lat": 40.570277,
+    "lon": -122.366766,
+    "population": 93502
+  },
+  {
+    "name": "Redlands",
+    "lat": 34.053506,
+    "lon": -117.170476,
+    "population": 74279
+  },
+  {
+    "name": "Redondo Beach",
+    "lat": 33.849538,
+    "lon": -118.400755,
+    "population": 68075
+  },
+  {
+    "name": "Redwood City",
+    "lat": 37.515274,
+    "lon": -122.213672,
+    "population": 82982
+  },
+  {
+    "name": "Reedley",
+    "lat": 36.599374,
+    "lon": -119.447781,
+    "population": 26138
+  },
+  {
+    "name": "Rialto",
+    "lat": 34.117427,
+    "lon": -117.389211,
+    "population": 104918
+  },
+  {
+    "name": "Richmond",
+    "lat": 37.952278,
+    "lon": -122.360609,
+    "population": 115353
+  },
+  {
+    "name": "Ridgecrest",
+    "lat": 35.628542,
+    "lon": -117.663992,
+    "population": 28373
+  },
+  {
+    "name": "Rio Dell",
+    "lat": 40.49557,
+    "lon": -124.115163,
+    "population": 3259
+  },
+  {
+    "name": "Rio Vista",
+    "lat": 38.176672,
+    "lon": -121.703406,
+    "population": 10248
+  },
+  {
+    "name": "Ripon",
+    "lat": 37.742007,
+    "lon": -121.130373,
+    "population": 16252
+  },
+  {
+    "name": "Riverbank",
+    "lat": 37.726022,
+    "lon": -120.94484,
+    "population": 25625
+  },
+  {
+    "name": "Riverside",
+    "lat": 33.938143,
+    "lon": -117.393168,
+    "population": 323757
+  },
+  {
+    "name": "Rocklin",
+    "lat": 38.806868,
+    "lon": -121.249696,
+    "population": 75129
+  },
+  {
+    "name": "Rohnert Park",
+    "lat": 38.347617,
+    "lon": -122.700896,
+    "population": 44894
+  },
+  {
+    "name": "Rolling Hills",
+    "lat": 33.760016,
+    "lon": -118.347168,
+    "population": 1645
+  },
+  {
+    "name": "Rolling Hills Estates",
+    "lat": 33.778138,
+    "lon": -118.333117,
+    "population": 8007
+  },
+  {
+    "name": "Rosemead",
+    "lat": 34.06888,
+    "lon": -118.08268,
+    "population": 49582
+  },
+  {
+    "name": "Roseville",
+    "lat": 38.770296,
+    "lon": -121.319634,
+    "population": 163304
+  },
+  {
+    "name": "Ross",
+    "lat": 37.963821,
+    "lon": -122.561614,
+    "population": 2297
+  },
+  {
+    "name": "Sacramento",
+    "lat": 38.567694,
+    "lon": -121.468161,
+    "population": 535798
+  },
+  {
+    "name": "St. Helena",
+    "lat": 38.512806,
+    "lon": -122.468076,
+    "population": 5257
+  },
+  {
+    "name": "Salinas",
+    "lat": 36.690217,
+    "lon": -121.633793,
+    "population": 160783
+  },
+  {
+    "name": "San Anselmo",
+    "lat": 37.982117,
+    "lon": -122.569921,
+    "population": 12645
+  },
+  {
+    "name": "San Bernardino",
+    "lat": 34.14114,
+    "lon": -117.294635,
+    "population": 224775
+  },
+  {
+    "name": "San Bruno",
+    "lat": 37.62556,
+    "lon": -122.431397,
+    "population": 42035
+  },
+  {
+    "name": "San Buenaventura (Ventura)",
+    "lat": 34.26778,
+    "lon": -119.254206,
+    "population": 109831
+  },
+  {
+    "name": "San Carlos",
+    "lat": 37.499034,
+    "lon": -122.267572,
+    "population": 29403
+  },
+  {
+    "name": "San Clemente",
+    "lat": 33.449143,
+    "lon": -117.61312,
+    "population": 62627
+  },
+  {
+    "name": "Sand City",
+    "lat": 36.62177,
+    "lon": -121.847668,
+    "population": 328
+  },
+  {
+    "name": "San Diego",
+    "lat": 32.830391,
+    "lon": -117.120923,
+    "population": 1404452
+  },
+  {
+    "name": "San Dimas",
+    "lat": 34.107957,
+    "lon": -117.808529,
+    "population": 33226
+  },
+  {
+    "name": "San Fernando",
+    "lat": 34.288652,
+    "lon": -118.436243,
+    "population": 23488
+  },
+  {
+    "name": "San Francisco",
+    "lat": 37.727239,
+    "lon": -123.032229,
+    "population": 827526
+  },
+  {
+    "name": "San Gabriel",
+    "lat": 34.094636,
+    "lon": -118.098469,
+    "population": 37926
+  },
+  {
+    "name": "Sanger",
+    "lat": 36.700864,
+    "lon": -119.55773,
+    "population": 26649
+  },
+  {
+    "name": "San Jacinto",
+    "lat": 33.798864,
+    "lon": -116.995914,
+    "population": 55515
+  },
+  {
+    "name": "San Joaquin",
+    "lat": 36.60559,
+    "lon": -120.189766,
+    "population": 3679
+  },
+  {
+    "name": "San Jose",
+    "lat": 37.296011,
+    "lon": -121.814552,
+    "population": 997368
+  },
+  {
+    "name": "San Juan Bautista",
+    "lat": 36.845132,
+    "lon": -121.536949,
+    "population": 2118
+  },
+  {
+    "name": "San Juan Capistrano",
+    "lat": 33.500889,
+    "lon": -117.654388,
+    "population": 35469
+  },
+  {
+    "name": "San Leandro",
+    "lat": 37.703368,
+    "lon": -122.163036,
+    "population": 86571
+  },
+  {
+    "name": "San Luis Obispo",
+    "lat": 35.266195,
+    "lon": -120.668438,
+    "population": 49729
+  },
+  {
+    "name": "San Marcos",
+    "lat": 33.132567,
+    "lon": -117.169892,
+    "population": 96620
+  },
+  {
+    "name": "San Marino",
+    "lat": 34.122671,
+    "lon": -118.112911,
+    "population": 12105
+  },
+  {
+    "name": "San Mateo",
+    "lat": 37.56031,
+    "lon": -122.3106,
+    "population": 103006
+  },
+  {
+    "name": "San Pablo",
+    "lat": 37.962861,
+    "lon": -122.342581,
+    "population": 31562
+  },
+  {
+    "name": "San Rafael",
+    "lat": 37.981003,
+    "lon": -122.50693,
+    "population": 59961
+  },
+  {
+    "name": "San Ramon",
+    "lat": 37.765258,
+    "lon": -121.931987,
+    "population": 85924
+  },
+  {
+    "name": "Santa Ana",
+    "lat": 33.736332,
+    "lon": -117.8829,
+    "population": 316184
+  },
+  {
+    "name": "Santa Barbara",
+    "lat": 34.403592,
+    "lon": -119.713714,
+    "population": 87291
+  },
+  {
+    "name": "Santa Clara",
+    "lat": 37.364621,
+    "lon": -121.967973,
+    "population": 133132
+  },
+  {
+    "name": "Santa Clarita",
+    "lat": 34.416504,
+    "lon": -118.500693,
+    "population": 229159
+  },
+  {
+    "name": "Santa Cruz",
+    "lat": 36.974385,
+    "lon": -122.035268,
+    "population": 62581
+  },
+  {
+    "name": "Santa Fe Springs",
+    "lat": 33.933565,
+    "lon": -118.062611,
+    "population": 18683
+  },
+  {
+    "name": "Santa Maria",
+    "lat": 34.933076,
+    "lon": -120.443559,
+    "population": 111346
+  },
+  {
+    "name": "Santa Monica",
+    "lat": 34.010911,
+    "lon": -118.498245,
+    "population": 90729
+  },
+  {
+    "name": "Santa Paula",
+    "lat": 34.354941,
+    "lon": -119.066271,
+    "population": 31786
+  },
+  {
+    "name": "Santa Rosa",
+    "lat": 38.445824,
+    "lon": -122.706181,
+    "population": 177524
+  },
+  {
+    "name": "Santee",
+    "lat": 32.85499,
+    "lon": -116.986056,
+    "population": 59104
+  },
+  {
+    "name": "Saratoga",
+    "lat": 37.268326,
+    "lon": -122.02622,
+    "population": 30486
+  },
+  {
+    "name": "Sausalito",
+    "lat": 37.858369,
+    "lon": -122.491844,
+    "population": 7075
+  },
+  {
+    "name": "Scotts Valley",
+    "lat": 37.055499,
+    "lon": -122.011769,
+    "population": 11828
+  },
+  {
+    "name": "Seal Beach",
+    "lat": 33.754399,
+    "lon": -118.07132,
+    "population": 24421
+  },
+  {
+    "name": "Seaside",
+    "lat": 36.625058,
+    "lon": -121.817804,
+    "population": 31524
+  },
+  {
+    "name": "Sebastopol",
+    "lat": 38.400003,
+    "lon": -122.827586,
+    "population": 7388
+  },
+  {
+    "name": "Selma",
+    "lat": 36.571768,
+    "lon": -119.613952,
+    "population": 24505
+  },
+  {
+    "name": "Shafter",
+    "lat": 35.479421,
+    "lon": -119.201285,
+    "population": 22754
+  },
+  {
+    "name": "Shasta Lake",
+    "lat": 40.676564,
+    "lon": -122.380909,
+    "population": 10244
+  },
+  {
+    "name": "Sierra Madre",
+    "lat": 34.168771,
+    "lon": -118.050216,
+    "population": 10775
+  },
+  {
+    "name": "Signal Hill",
+    "lat": 33.803461,
+    "lon": -118.169735,
+    "population": 11279
+  },
+  {
+    "name": "Simi Valley",
+    "lat": 34.266887,
+    "lon": -118.748458,
+    "population": 125778
+  },
+  {
+    "name": "Solana Beach",
+    "lat": 32.9913,
+    "lon": -117.258062,
+    "population": 12868
+  },
+  {
+    "name": "Soledad",
+    "lat": 36.434522,
+    "lon": -121.317759,
+    "population": 26345
+  },
+  {
+    "name": "Solvang",
+    "lat": 34.593758,
+    "lon": -120.13968,
+    "population": 5988
+  },
+  {
+    "name": "Sonoma",
+    "lat": 38.290331,
+    "lon": -122.459831,
+    "population": 10606
+  },
+  {
+    "name": "Sonora",
+    "lat": 37.981707,
+    "lon": -120.382755,
+    "population": 4855
+  },
+  {
+    "name": "South El Monte",
+    "lat": 34.050377,
+    "lon": -118.048384,
+    "population": 19121
+  },
+  {
+    "name": "South Gate",
+    "lat": 33.944159,
+    "lon": -118.192761,
+    "population": 90805
+  },
+  {
+    "name": "South Lake Tahoe",
+    "lat": 38.928218,
+    "lon": -119.981,
+    "population": 21225
+  },
+  {
+    "name": "South Pasadena",
+    "lat": 34.108967,
+    "lon": -118.156618,
+    "population": 25656
+  },
+  {
+    "name": "South San Francisco",
+    "lat": 37.655104,
+    "lon": -122.376234,
+    "population": 64660
+  },
+  {
+    "name": "Stanton",
+    "lat": 33.800233,
+    "lon": -117.993449,
+    "population": 41188
+  },
+  {
+    "name": "Stockton",
+    "lat": 37.976553,
+    "lon": -121.308598,
+    "population": 324975
+  },
+  {
+    "name": "Suisun City",
+    "lat": 38.248334,
+    "lon": -122.010066,
+    "population": 29614
+  },
+  {
+    "name": "Sunnyvale",
+    "lat": 37.385797,
+    "lon": -122.026316,
+    "population": 156792
+  },
+  {
+    "name": "Susanville",
+    "lat": 40.433674,
+    "lon": -120.628306,
+    "population": 12359
+  },
+  {
+    "name": "Sutter Creek",
+    "lat": 38.392445,
+    "lon": -120.798969,
+    "population": 2709
+  },
+  {
+    "name": "Taft",
+    "lat": 35.126696,
+    "lon": -119.424194,
+    "population": 6988
+  },
+  {
+    "name": "Tehachapi",
+    "lat": 35.142959,
+    "lon": -118.446036,
+    "population": 11114
+  },
+  {
+    "name": "Tehama",
+    "lat": 40.021776,
+    "lon": -122.126901,
+    "population": 436
+  },
+  {
+    "name": "Temecula",
+    "lat": 33.493073,
+    "lon": -117.131734,
+    "population": 112431
+  },
+  {
+    "name": "Temple City",
+    "lat": 34.102156,
+    "lon": -118.057971,
+    "population": 34989
+  },
+  {
+    "name": "Thousand Oaks",
+    "lat": 34.19329,
+    "lon": -118.874235,
+    "population": 124229
+  },
+  {
+    "name": "Tiburon",
+    "lat": 37.886768,
+    "lon": -122.462619,
+    "population": 8933
+  },
+  {
+    "name": "Torrance",
+    "lat": 33.830453,
+    "lon": -118.356618,
+    "population": 139576
+  },
+  {
+    "name": "Tracy",
+    "lat": 37.727396,
+    "lon": -121.452195,
+    "population": 100136
+  },
+  {
+    "name": "Trinidad",
+    "lat": 41.057708,
+    "lon": -124.143255,
+    "population": 321
+  },
+  {
+    "name": "Truckee",
+    "lat": 39.350548,
+    "lon": -120.193943,
+    "population": 17240
+  },
+  {
+    "name": "Tulare",
+    "lat": 36.200246,
+    "lon": -119.339775,
+    "population": 72601
+  },
+  {
+    "name": "Tulelake",
+    "lat": 41.95346,
+    "lon": -121.474897,
+    "population": 857
+  },
+  {
+    "name": "Turlock",
+    "lat": 37.505524,
+    "lon": -120.859269,
+    "population": 72888
+  },
+  {
+    "name": "Tustin",
+    "lat": 33.730927,
+    "lon": -117.810596,
+    "population": 78863
+  },
+  {
+    "name": "Twentynine Palms",
+    "lat": 34.147804,
+    "lon": -116.065991,
+    "population": 26563
+  },
+  {
+    "name": "Ukiah",
+    "lat": 39.14647,
+    "lon": -123.204438,
+    "population": 16067
+  },
+  {
+    "name": "Union City",
+    "lat": 37.602759,
+    "lon": -122.01884,
+    "population": 66196
+  },
+  {
+    "name": "Upland",
+    "lat": 34.116073,
+    "lon": -117.659922,
+    "population": 79684
+  },
+  {
+    "name": "Vacaville",
+    "lat": 38.358621,
+    "lon": -121.968601,
+    "population": 103994
+  },
+  {
+    "name": "Vallejo",
+    "lat": 38.106909,
+    "lon": -122.262339,
+    "population": 123475
+  },
+  {
+    "name": "Vernon",
+    "lat": 34.001123,
+    "lon": -118.210869,
+    "population": 211
+  },
+  {
+    "name": "Victorville",
+    "lat": 34.527735,
+    "lon": -117.353579,
+    "population": 140721
+  },
+  {
+    "name": "Villa Park",
+    "lat": 33.817985,
+    "lon": -117.811293,
+    "population": 5698
+  },
+  {
+    "name": "Visalia",
+    "lat": 36.32921,
+    "lon": -119.326984,
+    "population": 146271
+  },
+  {
+    "name": "Vista",
+    "lat": 33.189528,
+    "lon": -117.238582,
+    "population": 99322
+  },
+  {
+    "name": "Walnut",
+    "lat": 34.037195,
+    "lon": -117.855606,
+    "population": 27250
+  },
+  {
+    "name": "Walnut Creek",
+    "lat": 37.902666,
+    "lon": -122.040479,
+    "population": 70817
+  },
+  {
+    "name": "Wasco",
+    "lat": 35.593785,
+    "lon": -119.367101,
+    "population": 27409
+  },
+  {
+    "name": "Waterford",
+    "lat": 37.642685,
+    "lon": -120.754152,
+    "population": 9271
+  },
+  {
+    "name": "Watsonville",
+    "lat": 36.923587,
+    "lon": -121.772395,
+    "population": 51320
+  },
+  {
+    "name": "Weed",
+    "lat": 41.412087,
+    "lon": -122.380966,
+    "population": 2633
+  },
+  {
+    "name": "West Covina",
+    "lat": 34.055941,
+    "lon": -117.909937,
+    "population": 106920
+  },
+  {
+    "name": "West Hollywood",
+    "lat": 34.088268,
+    "lon": -118.371831,
+    "population": 34371
+  },
+  {
+    "name": "Westlake Village",
+    "lat": 34.136675,
+    "lon": -118.817367,
+    "population": 7593
+  },
+  {
+    "name": "Westminster",
+    "lat": 33.752292,
+    "lon": -117.993868,
+    "population": 89537
+  },
+  {
+    "name": "Westmorland",
+    "lat": 33.038996,
+    "lon": -115.622441,
+    "population": 2045
+  },
+  {
+    "name": "West Sacramento",
+    "lat": 38.554368,
+    "lon": -121.548663,
+    "population": 55991
+  },
+  {
+    "name": "Wheatland",
+    "lat": 39.031163,
+    "lon": -121.389996,
+    "population": 4110
+  },
+  {
+    "name": "Whittier",
+    "lat": 33.966827,
+    "lon": -118.020122,
+    "population": 85589
+  },
+  {
+    "name": "Wildomar",
+    "lat": 33.617278,
+    "lon": -117.258312,
+    "population": 37736
+  },
+  {
+    "name": "Williams",
+    "lat": 39.14978,
+    "lon": -122.138968,
+    "population": 5598
+  },
+  {
+    "name": "Willits",
+    "lat": 39.405006,
+    "lon": -123.348889,
+    "population": 4844
+  },
+  {
+    "name": "Willows",
+    "lat": 39.514752,
+    "lon": -122.199178,
+    "population": 6079
+  },
+  {
+    "name": "Windsor",
+    "lat": 38.542099,
+    "lon": -122.808613,
+    "population": 25846
+  },
+  {
+    "name": "Winters",
+    "lat": 38.533271,
+    "lon": -121.975473,
+    "population": 7825
+  },
+  {
+    "name": "Woodlake",
+    "lat": 36.412828,
+    "lon": -119.100718,
+    "population": 7774
+  },
+  {
+    "name": "Woodland",
+    "lat": 38.67137,
+    "lon": -121.749025,
+    "population": 62983
+  },
+  {
+    "name": "Woodside",
+    "lat": 37.42215,
+    "lon": -122.258593,
+    "population": 5123
+  },
+  {
+    "name": "Yorba Linda",
+    "lat": 33.889038,
+    "lon": -117.77207,
+    "population": 66489
+  },
+  {
+    "name": "Yountville",
+    "lat": 38.393512,
+    "lon": -122.365536,
+    "population": 3280
+  },
+  {
+    "name": "Yreka",
+    "lat": 41.724032,
+    "lon": -122.63157,
+    "population": 7686
+  },
+  {
+    "name": "Yuba City",
+    "lat": 39.129842,
+    "lon": -121.641549,
+    "population": 69148
+  },
+  {
+    "name": "Yucaipa",
+    "lat": 34.03357,
+    "lon": -117.042887,
+    "population": 54465
+  },
+  {
+    "name": "Yucca Valley",
+    "lat": 34.123347,
+    "lon": -116.421557,
+    "population": 21858
+  }
+]

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>California City Quiz</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+  <script src="/socket.io/socket.io.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      height: 100vh;
+      display: flex;
+    }
+
+    /* LEFT PANEL */
+    #panel {
+      width: 320px;
+      padding: 12px;
+      box-sizing: border-box;
+      background: #f7f7f7;
+      overflow-y: auto;
+      border-right: 1px solid #ccc;
+    }
+
+    #cityInput {
+      width: 100%;
+      padding: 6px;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .stat {
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    #guessedList {
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    .city-hidden {
+      visibility: hidden;   /* not readable */
+      height: 0;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .city-revealed {
+      visibility: visible;
+      height: auto;
+      font-weight: bold;
+      margin: 4px 0;
+    }
+
+    /* MAP */
+    #map {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+
+<div id="panel">
+  <input
+    id="cityInput"
+    placeholder="Type a California city & press Enter"
+    autocomplete="off"
+  />
+
+  <div class="stat">Score: <span id="score">0</span></div>
+  <div class="stat">Time: <span id="time">300</span>s</div>
+  <div class="stat">
+    Population covered:
+    <span id="popPercent">0.00</span>%
+  </div>
+
+  <hr>
+
+  <div id="guessedList"></div>
+</div>
+
+<div id="map"></div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
